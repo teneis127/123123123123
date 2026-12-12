@@ -1,0 +1,5 @@
+*.exe
+*.o
+test_all
+combgen
+build/
